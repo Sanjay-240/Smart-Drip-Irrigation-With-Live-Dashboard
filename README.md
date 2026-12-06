@@ -85,7 +85,7 @@ Smart-Drip-Irrigation-With-Live-Dashboard/
 
 The complete project report is available here:
 
-[Smart_Drip_Irrigation_With_Live_Dashboard_Final.pdf](Smart-Drip-Irrigation-With-Live-Dashboard/Smart_Drip_Irrigation_With_Live_Dashboard_Final.pdf)
+[Smart_Drip_Irrigation_With_Live_Dashboard_Final_Report.pdf](Smart-Drip-Irrigation-With-Live-Dashboard/Smart_Drip_Irrigation_With_Live_Dashboard_Final_Report.pdf)
 
 ## 📚 Step by Step Guides
 
