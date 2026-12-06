@@ -136,7 +136,7 @@ Developed under the guidance of the project guide at SSVPS's Bapusaheb Shivajira
 
 The system can be further improved by:
 
-- Adding a soil moisture sensor for more accurate watering.
+- Adding more sensors such as rain and soil temperature for smarter watering.
 - Adding a mobile application for remote control.
 - Integrating cloud-based monitoring and data logging.
 - Adding weather-based irrigation scheduling.
