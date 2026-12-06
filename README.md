@@ -72,8 +72,8 @@ DHT11 Sensor ↓ Raspberry Pi Pico ↓ BC547 Transistor ↓ Relay Module ↓ Sol
   <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_08.jpeg" width="350" height="400"></td>
 </p>
 <p align="center">
-  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_09.jpeg" width="300" height="400"></td>
-  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_10.jpeg" width="300" height="400"></td>
+  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_09.jpeg" width="350" height="400"></td>
+  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_10.jpeg" width="350" height="400"></td>
 </p>
 
 ## 📂 Project Structure
