@@ -56,24 +56,24 @@ DHT11 Sensor ↓ Raspberry Pi Pico ↓ BC547 Transistor ↓ Relay Module ↓ Sol
 
 ## 📷 Project Images
 <p align="center">
-  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_01.jpeg" width="45%">
-  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_02.jpeg" width="45%">
+  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_01.jpeg" width="40%">
+  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_02.jpeg" width="35%">
 </p>
 <p align="center">
-  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_03.jpeg" width="45%">
-  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_04.jpeg" width="45%">
+  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_03.jpeg" width="40%">
+  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_04.jpeg" width="35%">
 </p>
 <p align="center">
-  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_05.jpeg" width="45%">
-  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_06.jpeg" width="45%">
+  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_05.jpeg" width="40%">
+  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_06.jpeg" width="30%">
 </p>
 <p align="center">
-  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_07.jpeg" width="45%">
-  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_08.jpeg" width="45%">
+  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_07.jpeg" width="40%">
+  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_08.jpeg" width="30%">
 </p>
 <p align="center">
-  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_09.jpeg" width="45%">
-  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_10.jpeg" width="45%">
+  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_09.jpeg" width="40%">
+  <img src="Smart-Drip-Irrigation-With-Live-Dashboard/Project_Photos/IMG_10.jpeg" width="30%">
 </p>
 
 ## 📂 Project Structure
